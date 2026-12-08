@@ -72,10 +72,6 @@ requirements:
     - pandas >=0.24.0,<4.0
     - scipy
     - six
-    - plotly
-    - matplotlib-base
-    - python-graphviz
-    #python-graphviz avoids the pip check error
   run_constrained:
     - __cuda  # [cuda_compiler_version != "None"]
     # relax jupyterlab version constraints from those used in the build
